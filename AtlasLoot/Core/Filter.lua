@@ -88,7 +88,8 @@ local ClassHides = {
 	["WARLOCK"] = {["Armor"] = {true,false,false,false},["WeaponsMeele"] = {true,true,false,true,false,false,false,true,false},["WeaponsMeeleTwoHand"] = {false,false,false},["WeaponsRanged"] = {true,false,false,false,false},["Relics"] = {false,false,false,false},["Other"] = {true,true,true,true}},
 	["WARRIOR"] = {["Armor"] = {true,true,true,true},["WeaponsMeele"] = {true,true,true,true,true,true,true,true,true},["WeaponsMeeleTwoHand"] = {true,true,true},["WeaponsRanged"] = {false,true,true,true,true},["Relics"] = {false,false,false,false},["Other"] = {true,true,true,true}},
 	["DEATHKNIGHT"] = {["Armor"] = {true,true,true,true},["WeaponsMeele"] = {true,false,true,false,true,true,false,true,false},["WeaponsMeeleTwoHand"] = {true,false,true},["WeaponsRanged"] = {false,false,false,false,false},["Relics"] = {false,false,false,true},["Other"] = {true,true,true,true}},
-	["DEMONHUNTER"] = {["Armor"] = {true,true,false,false},["WeaponsMeele"] = {false,false,false,false,true,false,false,true,true},["WeaponsMeeleTwoHand"] = {false,false,false},["WeaponsRanged"] = {false,false,false,false,false},["Relics"] = {false,false,false,false},["Other"] = {true,true,true,true}}
+	["DEMONHUNTER"] = {["Armor"] = {true,true,false,false},["WeaponsMeele"] = {false,false,false,false,true,false,false,true,true},["WeaponsMeeleTwoHand"] = {false,false,false},["WeaponsRanged"] = {false,false,false,false,false},["Relics"] = {false,false,false,false},["Other"] = {true,true,true,true}},
+	["MONK"] = {["Armor"] = {true,true,false,false},["WeaponsMeele"] = {true,false,true,true,true,true,false,true,true},["WeaponsMeeleTwoHand"] = {false,false,false},["WeaponsRanged"] = {false,false,false,false,false},["Relics"] = {false,false,false,false},["Other"] = {true,true,true,true}}
 }
 
 -- **********************************************************************
